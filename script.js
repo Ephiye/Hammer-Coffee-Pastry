@@ -13,7 +13,6 @@ const menuData = {
         { name: "Chocolate custard cake",price: 80 },
         { name: "Banana cake", price: 200 },
         { name: "English cake", price: 200 },
-        { name: "Orange cake", price: 140 },
         { name: "Brownie cake", price: 200 },
         { name: "Croissant" , price: 250 },
         { name: "Chocolate croissant", price: 270 },
@@ -50,15 +49,16 @@ const menuData = {
             { name: "CAFÉ LATTE", price: 300 },
             { name: "CAPPUCCINO", price: 300 },
             { name: "PEANUT COFFEE", price: 200 },
-            { name: "AMERICANO", price: 260}, 
+            { name: "AMERICANO", price: 210}, 
             { name: "CARAMEL MACCHIATO", price: 220}
         ],
         coldDrinks: [
+            { name: "COLD MILK",  price: 270 },
             { name: "ICED LATTE", price: 300 },
             { name: "FASTING ICED LATTE", price: 350 },
             { name: "ICED COFFEE", price: 200 },
             { name: "ICED TEA", price: 150 },
-            { name: "ICED AMERICANO",price:270 },
+            { name: "ICED AMERICANO",price:220 },
             { name: "WATER", price: 100 },
             { name: "CHOCOLATE ICED LATTE", price: 350},
             { name: "CARAMEL ICED LATTE",price: 350}
