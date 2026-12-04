@@ -36,10 +36,10 @@ const menuData = {
             { name: "TEA LATTE", price: 290 },
             { name: "HOT MILK", price:280 },
             { name: "LEMON TEA", price: 130 },
-            { name :"MATCHA LATTE",price :400},
-            { name :"MOCHA LATTE" , price :350},
-            { name :"VANILLA LATTE", price :350},
-            { name :"CARAMEL LATTE", price :350}
+            { name : "MATCHA LATTE",price :400},
+            { name : "MOCHA LATTE" , price :350},
+            { name : "VANILLA LATTE", price :350},
+            { name : "CARAMEL LATTE", price :350}
         ],
         espresso: [
             { name: "NORMAL COFFEE", price: 150 },
