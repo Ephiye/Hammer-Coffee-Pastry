@@ -36,10 +36,10 @@ const menuData = {
             { name: "TEA LATTE", price: 290 },
             { name: "HOT MILK", price:280 },
             { name: "LEMON TEA", price: 130 },
-            { name : "MATCHA LATTE",price :400},
-            { name : "MOCHA LATTE" , price :350},
-            { name : "VANILLA LATTE", price :350},
-            { name : "CARAMEL LATTE", price :350}
+            { name : "MATCHA LATTE",price: 400},
+            { name : "MOCHA LATTE" , price: 350},
+            { name : "VANILLA LATTE", price: 350},
+            { name : "CARAMEL LATTE", price: 350}
         ],
         espresso: [
             { name: "NORMAL COFFEE", price: 150 },
@@ -62,17 +62,17 @@ const menuData = {
             { name: "FASTING ICED LATTE", price: 400 },
             { name: "ICED COFFEE", price: 200 },
             { name: "ICED TEA", price: 150 },
-            { name: "ICED AMERICANO", price:220 },
+            { name: "ICED AMERICANO", price: 220 },
             { name: "WATER", price: 100 },
             { name: "ICED CARAMEL LATTE",price: 350 },
-            { name :"ICED MOCHA LATTE", price :400 },
+            { name:"ICED MOCHA LATTE", price: 400 },
             { name: "ICED MATCHA LATTE", price: 480 },
-            { name : "ICED MATCHA", price: 450 },
-            { name : "ICED CARAMEL MATCHA", price: 500 },
-            { name : "ICED VANILLA MATCHA" , price: 500 },
-            { name : "ICED STRAWBERRY MATCHA" , price :500 },
-            { name : "ICED FASTING MATCHA " , price :700 },  
-            { name : "ICED MATCHA COFFEE", price :500 }
+            { name: "ICED MATCHA", price: 450 },
+            { name: "ICED CARAMEL MATCHA", price: 500 },
+            { name: "ICED VANILLA MATCHA" , price: 500 },
+            { name: "ICED STRAWBERRY MATCHA", price: 500 },
+            { name: "ICED FASTING MATCHA", price: 700 }, 
+            { name: "ICED MATCHA COFFEE", price: 500 }
         ]
     },
     footer: "✧ Sweet cakes, strong coffee and a bright day. ✧"
