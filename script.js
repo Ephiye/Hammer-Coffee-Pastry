@@ -62,7 +62,7 @@ const menuData = {
             { name: "FASTING ICED LATTE", price: 400 },
             { name: "ICED COFFEE", price: 200 },
             { name: "ICED TEA", price: 150 },
-            { name: "ICED AMERICANO",price:220 },
+            { name: "ICED AMERICANO", price:220 },
             { name: "WATER", price: 100 },
             { name: "ICED CARAMEL LATTE",price: 350},
             { name :"ICED MOCHA LATTE", price :400},
@@ -70,9 +70,9 @@ const menuData = {
             { name : "ICED MATCHA", price: 450},
             { name : "ICED CARAMEL MATCHA", price: 500},
             { name : "ICED VANILLA MATCHA" , price: 500},
-            { name : "ICED STRAWBERRY MATCHA" ,price :500},
-            { name : "ICED FASTING MATCHA " ,price :700},  
-            { name : "ICED MATCHA COFFEE",price :500}
+            { name : "ICED STRAWBERRY MATCHA" , price :500},
+            { name : "ICED FASTING MATCHA " , price :700},  
+            { name : "ICED MATCHA COFFEE", price :500}
         ]
     },
     footer: "✧ Sweet cakes, strong coffee and a bright day. ✧"
