@@ -25,7 +25,7 @@ const menuData = {
         { name: "1kg Chocolate cake", price: 2500 }
     ],
     drinks: {
-        hotdrinks: [
+        hotDrinks: [
             { name: "TEA", price: 110 },
             { name: "GREEN TEA", price: 110 },
             { name: "GINGER TEA", price: 150 },
